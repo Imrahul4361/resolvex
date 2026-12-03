@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: resolvex
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/resolvex}
+    username: ${DATABASE_USERNAME:resolvex}
+    password: ${DATABASE_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+server:
+  port: 8080
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
